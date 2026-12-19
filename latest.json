@@ -1,7 +1,7 @@
 {
-  "version": "1.7.26",
-  "tag": "v1.7.26",
-  "installer": "Muse-Switcher-1.7.26-Windows-x64-setup.exe",
-  "apk": "Muse-Switcher-HP-1.7.26.apk",
-  "base": "https://raw.githubusercontent.com/BloosomNet/muse-switcher-releases/main/releases/v1.7.26/"
+  "version": "1.7.28",
+  "tag": "v1.7.28",
+  "installer": "Muse-Switcher-1.7.28-Windows-x64-setup.exe",
+  "apk": "Muse-Switcher-HP-1.7.28.apk",
+  "base": "https://raw.githubusercontent.com/BloosomNet/muse-switcher-releases/main/releases/v1.7.28/"
 }
