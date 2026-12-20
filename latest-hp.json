@@ -1,9 +1,9 @@
 {
-  "version": "1.7.34",
+  "version": "1.7.35",
   "pc_version": "1.7.34",
-  "hp_version": "1.7.34",
-  "tag": "v1.7.34",
+  "hp_version": "1.7.35",
+  "tag": "v1.7.35",
   "installer": "Muse-Switcher-1.7.34-Windows-x64-setup.exe",
-  "apk": "Muse-Switcher-HP-1.7.34.apk",
-  "base": "https://raw.githubusercontent.com/BloosomNet/muse-switcher-releases/main/releases/v1.7.34/"
+  "apk": "Muse-Switcher-HP-1.7.35.apk",
+  "base": "https://raw.githubusercontent.com/BloosomNet/muse-switcher-releases/main/releases/v1.7.35/"
 }
