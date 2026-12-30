@@ -1,5 +1,6 @@
 {
   "lite_version": "0.1.1",
   "base": "https://raw.githubusercontent.com/BloosomNet/muse-switcher-releases/main/releases/lite-v0.1.1/",
-  "installer": "Muse-Lite-0.1.1-Windows-x64-setup.exe"
+  "installer": "Muse-Lite-0.1.1-Windows-x64-setup.exe",
+  "linux_installer": "Muse-Lite-0.1.1-Linux-x86_64.AppImage"
 }
